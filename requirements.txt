@@ -1,0 +1,32 @@
+# requirements.txt — Nexus AI
+# Install with: pip install -r requirements.txt
+#
+# DEPENDENCY CATEGORIES:
+# ── AI / LLM ─────────────────────────────────────────────────
+langchain>=0.2.0                  # AI orchestration framework
+langchain-google-genai>=1.0.0     # Google Gemini integration for LangChain
+google-generativeai>=0.7.0        # Google Gemini SDK (direct)
+
+# ── VECTOR DATABASE ────────────────────────────────────────────
+chromadb>=0.5.0                   # Embedded vector database
+
+# ── WEB FRAMEWORK (Backend) ────────────────────────────────────
+fastapi>=0.111.0                  # Modern async Python web framework
+uvicorn[standard]>=0.29.0         # ASGI server (runs FastAPI)
+python-multipart>=0.0.9           # Required for FastAPI file uploads
+
+# ── DATABASE (ORM) ─────────────────────────────────────────────
+sqlalchemy>=2.0.0                 # Python ORM for SQLite/PostgreSQL
+
+# ── DOCUMENT PROCESSING ────────────────────────────────────────
+PyPDF2>=3.0.0                     # PDF text extraction
+beautifulsoup4>=4.12.0            # HTML parsing (URL scraping)
+httpx>=0.27.0                     # Async HTTP client (URL fetching)
+
+# ── UI FRAMEWORK (Frontend) ────────────────────────────────────
+streamlit>=1.35.0                 # Python web UI framework
+requests>=2.32.0                  # HTTP client (frontend → backend calls)
+
+# ── UTILITIES ──────────────────────────────────────────────────
+python-dotenv>=1.0.0              # Load .env files for config
+pydantic>=2.0.0                   # Data validation (used by FastAPI)
