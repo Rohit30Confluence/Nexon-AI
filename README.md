@@ -160,6 +160,5 @@ Open: **http://localhost:8501**
 ## 👤 Author
 
 **Rohit Dinde**
-B.E. Computer Engineering · Sinhgad College of Engineering, Pune · 2025
 
 🔗 [LinkedIn](https://linkedin.com/in/rohitdinde) · 🐙 [GitHub](https://github.com/Rohit30Confluence) · 🌐 [Portfolio](https://rohit30confluence.github.io)
